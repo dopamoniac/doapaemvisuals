@@ -1,0 +1,8 @@
+
+{
+  "name": "Dopaem | Ultra-High Performance AI Ad Factory",
+  "description": "The dopamine hit for your brand visuals. Generate cinematic, high-impact video ads instantly with Dopaem's futuristic AI engine.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
